@@ -1,0 +1,10 @@
+{
+  "name": "Tagihan Air BUMDesa Marsada Marsiurupan",
+  "short_name": "Air BUMDesa",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0369a1",
+  "orientation": "portrait",
+  "icons": []
+}
