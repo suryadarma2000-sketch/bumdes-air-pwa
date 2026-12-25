@@ -1,17 +1,10 @@
 {
   "name": "Tagihan Air BUMDesa Marsada Marsiurupan",
   "short_name": "Air BUMDesa",
-  "description": "Aplikasi Lapangan Catat Meter, Scan QR Otomatis, Tunggakan & Cetak Struk 58mm Offline-First",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#0284c7",
+  "background_color": "#f8fafc",
+  "theme_color": "#0369a1",
   "orientation": "portrait",
-  "icons": [
-    {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%230284c7'/%3E%3Cpath d='M96 34C96 34 50 88 50 120a46 46 0 0 0 92 0c0-32-46-86-46-86z' fill='%23ffffff'/%3E%3C/svg%3E",
-      "sizes": "192x192",
-      "type": "image/svg+xml"
-    }
-  ]
+  "icons": []
 }
